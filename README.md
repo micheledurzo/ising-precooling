@@ -37,7 +37,7 @@ S = |X|/N = L|g|/(L^2) = |g|/L da cui < |g| >/L = sqrt (2/pi) / L che è circa 0
   </em>
 </p>
 
-Dai grafici seguenti si nota che, per h < h_c = 1 (che si ottiene dalla degenerazione dei due ground state, confrontando l'energia del ground state AFM di Néel con quella dello stato completamente magnetizzato dal campo), il sistema ha una transizione di fase ordine-disordine. Sotto una temperatura critica T_c(h) è ordinato alla Néel, mentre sopra di essa il campo magnetizza gli spin aumentando M e distruggendo S. La temperatura critica dell'antiferromagnete senza campo è 2.269·|J|/4 ≈ 0.57. Lo si ricava dal fatto che è possibile mappare ising 2d AFM ad ising 2d FM e quindi sfruttare la temperatura di Onsager. Per h→1 T_c tende a zero, ecco perché per h=0.99 il salto è meno ampio.
+Dai grafici seguenti si nota che, per h < h_c = 1 (che si ottiene dalla degenerazione dei due ground state, confrontando l'energia del ground state AFM di Néel con quella dello stato completamente magnetizzato dal campo), il sistema ha una transizione di fase ordine-disordine. Sotto una temperatura critica T_c(h) è ordinato alla Néel, mentre sopra di essa il campo magnetizza gli spin aumentando M e distruggendo S. La temperatura critica dell'antiferromagnete senza campo è 2.269·|J|/4 ≈ 0.57. Lo si ricava dal fatto che è possibile mappare Ising 2d AFM ad Ising 2d FM e quindi sfruttare la temperatura di Onsager. Per h→1 T_c tende a zero, ecco perché per h=0.99 il salto è meno ampio.
 <p align="center">
   <img src="figures/ufficiali/locus_h_70.png" width="700">
   <br>
